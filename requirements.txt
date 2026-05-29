@@ -1,0 +1,17 @@
+streamlit
+pandas
+numpy
+scikit-learn
+xgboost
+plotly
+streamlit-option-menu
+streamlit-extras
+streamlit-authenticator
+sqlalchemy
+sqlite3-api
+joblib
+openpyxl
+reportlab
+shap
+matplotlib
+seaborn
